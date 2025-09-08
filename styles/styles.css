@@ -1,0 +1,69 @@
+.container1{
+    display: flex;
+    flex-wrap: wrap;
+    /* flex-direction: column-reverse; */
+    /* align-content: center; */
+    /* justify-content: space-around; */
+    height: 60px;
+text-align: center;
+
+
+}
+
+.BoxA{
+    border: 1px solid black;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 25px;
+    height: 250px;
+    align-content: end;
+
+}
+#Box1{
+    background-color: lightseagreen;
+    width: 550px;
+}
+
+#Box2{
+    background-color: lightcoral;
+    width: 560px;
+}
+
+#Box3{
+    background-color: lightgoldenrodyellow;
+    width: 650px;
+}
+
+#Box4{
+    background-color: lightpink;
+    width: 570px;
+}
+
+#Box5{
+    background-color: lightblue;
+    width: 850px;
+}
+
+#Box6{
+    background-color: lightgreen;
+    width: 950px;
+}
+
+#Box7{
+    background-color: lightgray;
+    width: 750px;
+}
+
+#Box8{
+    background-color: lightcyan;
+    width: 600px;
+}
+
+#Box9{
+    background-color: lightyellow;
+    width: 340px;
+}
+
+#Box10{
+    background-color: lightsteelblue;
+    width: 580px;
+}
